@@ -23,4 +23,6 @@ A simple and responsive calculator web application built using **HTML, CSS, and 
 3. Press `=` to calculate the result.
 4. Use `C` or `AC` to clear the current calculation.
 
+NEW CODE MODIFIED
+
 No additional dependencies or installations are required.
